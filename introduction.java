@@ -6,6 +6,6 @@ class introduction
 			System.out.println("collage:YCC");
 			System.out.println("age:21");
 			System.out.println("blood group :A+");
-			System.out.println("hobbies:swiming");
+			System.out.println("hobbies:swiming,playing cricket");
 		}
 	}
